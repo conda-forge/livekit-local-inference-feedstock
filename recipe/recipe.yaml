@@ -1,5 +1,5 @@
 context:
-  version: "0.3.1"
+  version: "0.3.2"
 
 package:
   name: livekit-local-inference
@@ -19,92 +19,92 @@ source:
     then:
       - if: match(python, "3.11.*")
         then:
-          url: https://files.pythonhosted.org/packages/45/8a/0d6c52eeec644a6380980a09106301af804c5d4473411872acf238d24757/livekit_local_inference-0.3.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-          sha256: 2031b9e2eade0ca7457c568b7c8b2d2cd2b01bf3db534b964e912c53bc4892fa
+          url: https://files.pythonhosted.org/packages/6e/73/e04db26378f838c825aa416f3761a1203d5debcbe12beea086050af99696/livekit_local_inference-0.3.2-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+          sha256: b4fddbf60bcfeac226f3b4bed840042a469c62f69329a8da97bfc5587e9b0abf
       - if: match(python, "3.12.*")
         then:
-          url: https://files.pythonhosted.org/packages/7b/c9/3c7fbbded033b11f155b5ada2e7a9a00bd8fb1b065358a76be5257e611c9/livekit_local_inference-0.3.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-          sha256: 7a25a0ece9958f0afa8e29380b972b459f7bccbc5014e26c4ff0721963495df3
+          url: https://files.pythonhosted.org/packages/ae/90/20a277127553df2317d280a2899d2868e34753f362f12b41d17d6732b393/livekit_local_inference-0.3.2-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+          sha256: fbb68e849ee8f23e13e3f4693490c7d69a3f2d7e9cd2bb7a8d45485572c57387
       - if: match(python, "3.13.*")
         then:
-          url: https://files.pythonhosted.org/packages/97/0e/5b255e4d338bb6fca2e38c19c8f98eaa65dc65d55aa4db4733f2ffd6120d/livekit_local_inference-0.3.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-          sha256: aff3c1dc96e534fa9c7608510a9f7e37bafc33e89c75fdfb7681d672ae78e72f
+          url: https://files.pythonhosted.org/packages/34/13/2703eee3692371cc0e24e1f0708a0b08be0b1459ff8a22b161e67d4b3384/livekit_local_inference-0.3.2-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+          sha256: 10ff4dc799f41c635824c1bf5779d618c2f8c2e3617eebcd6c47df896c90c777
       - if: match(python, "3.14.*")
         then:
-          url: https://files.pythonhosted.org/packages/7b/f3/038560ce567a7ac775099d108549caa1002e4a757be758635b8b07a5b436/livekit_local_inference-0.3.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-          sha256: ac8dd9ffd62a0699ae69e6ae950bb0e495290c104c59f169eb947439edbcedd0
+          url: https://files.pythonhosted.org/packages/58/c9/48d10d39a0b603914bac66f0ca8dfb659d3d91729ffb6cdf499d67082fcb/livekit_local_inference-0.3.2-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+          sha256: 30828351b300508ba3da3a83524644266305facc43d477ec9d0dc5e55278b560
   - if: target_platform == "linux-aarch64"
     then:
       - if: match(python, "3.11.*")
         then:
-          url: https://files.pythonhosted.org/packages/88/d8/2e18e74fb91cb067ec06bcb2b61cae63c2498014fb40921f723282a577c9/livekit_local_inference-0.3.1-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
-          sha256: b283286c83bd905c410114336306950e085baebf0ce51c5296794bd7accb47ec
+          url: https://files.pythonhosted.org/packages/5d/63/2870bbd33a49e1b405874af734416e864c65842445aee8dcacda8ca03dc0/livekit_local_inference-0.3.2-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
+          sha256: ee23704143946386f770384d5b14e1eda4af0f136c96e8cfbadc557f9c8a0bd0
       - if: match(python, "3.12.*")
         then:
-          url: https://files.pythonhosted.org/packages/97/57/429985bea2a265e6602b59cf4e2da4377a51074b86d5f2702c0ad4e239eb/livekit_local_inference-0.3.1-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
-          sha256: 255f0955c07ad30f37fb8f66745cf359450328fbf4dba219a2913a7ea9a0d4c8
+          url: https://files.pythonhosted.org/packages/a3/cd/e49a71d354572b5c26fac83118e212aa4bc76aded3413e2f3698d067bc31/livekit_local_inference-0.3.2-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
+          sha256: 55f3210584debeaac34408ecc93d60ab08f5f23cc549df7fb57178a4f4af2e79
       - if: match(python, "3.13.*")
         then:
-          url: https://files.pythonhosted.org/packages/62/ed/968db77bacb35ea487d2e0345d2e931f170b99440d99c9fd5f322eb427e0/livekit_local_inference-0.3.1-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
-          sha256: 5120596e9d1336d3b993c11279746c086667420fe5ede133cd3c53e6229fa798
+          url: https://files.pythonhosted.org/packages/c1/01/e003e0fddfec9af987651647efea305309316169c7764c4809c211ab69b2/livekit_local_inference-0.3.2-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
+          sha256: ca83842ab20c47a014d171131856927c9a87b2172da8eeb24809cbb3d3400896
       - if: match(python, "3.14.*")
         then:
-          url: https://files.pythonhosted.org/packages/f3/ac/82b229a99ee1a848636a13bb086e49763d19f1faf433fa3961bcb5903fc5/livekit_local_inference-0.3.1-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
-          sha256: 554e6d0f480c1f00e52bd68baa4cb7967a132379c8684b6b08f2930b7b0ce6b2
+          url: https://files.pythonhosted.org/packages/37/fa/22379eb3a2eadd771abe56e1cdf6cb89548e4ff3d62e63bce99d440fa032/livekit_local_inference-0.3.2-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
+          sha256: 9322a62f2023c31bfebe8ecb12e044b550e12754d62689556bac1129b915a5fb
   - if: target_platform == "osx-64"
     then:
       - if: match(python, "3.11.*")
         then:
-          url: https://files.pythonhosted.org/packages/f2/77/7d82d29702516d3a24cf3ae6f539ca4507f93ce1e18e9b5610cbe7d4c0ed/livekit_local_inference-0.3.1-cp311-cp311-macosx_10_9_x86_64.whl
-          sha256: b910df2ba5fed37de39cd819b0f72700c7c273a2608a9926bc83c1e0e715249e
+          url: https://files.pythonhosted.org/packages/5d/c3/7b1ff2983896a4afa70fd5799413e3ab69456822c0adc13eae397ca13fa7/livekit_local_inference-0.3.2-cp311-cp311-macosx_10_9_x86_64.whl
+          sha256: f30013a3f5694a88c41a701e4a67760d54d05d2951dd5b0de45ba2bef731bf25
       - if: match(python, "3.12.*")
         then:
-          url: https://files.pythonhosted.org/packages/40/c5/24c8eeabee30bb621dd46cee65d8c2be95cae80b5fc9c61d43ba212410ef/livekit_local_inference-0.3.1-cp312-cp312-macosx_10_13_x86_64.whl
-          sha256: 202d3f16af3d8fb509793fb09ef7bbe808a5c1b5cdd101487cc75bcd22e46812
+          url: https://files.pythonhosted.org/packages/8d/36/d0df5c214a15ef2781f23cac7d3ffa29a477fdfe29d29c2b6cc5718d4b2b/livekit_local_inference-0.3.2-cp312-cp312-macosx_10_13_x86_64.whl
+          sha256: 33766c5e6bf38bdd2c7b3a8a0d5562070a99bf98f3dd35c3e75a954056c7ed0a
       - if: match(python, "3.13.*")
         then:
-          url: https://files.pythonhosted.org/packages/ae/50/adbfb10f2d0e20c7944058c6dac19c599447b8ff1f555bd6c3f32b8876fd/livekit_local_inference-0.3.1-cp313-cp313-macosx_10_13_x86_64.whl
-          sha256: 771c971da052fd6bec5b0885a4acdb12b6b0ccaebbc7c49b0824ae313107e57b
+          url: https://files.pythonhosted.org/packages/94/d5/6ec1cbcef3b5439a5e448444e22b4cd645ea8ecfe38e9074990cee134f62/livekit_local_inference-0.3.2-cp313-cp313-macosx_10_13_x86_64.whl
+          sha256: fde0214aa3f1097e046c90ce58ce2aa342a8672120f91e934a1425b8f5a8d18b
       - if: match(python, "3.14.*")
         then:
-          url: https://files.pythonhosted.org/packages/bf/7c/3d7ee3ad7ea5de23c851ed8b928b08188040f2b0a4da6564ddaae4bfceb8/livekit_local_inference-0.3.1-cp314-cp314-macosx_10_15_x86_64.whl
-          sha256: f58d45602229fc85509ca47d6e3ac37523733df246d33da4762d9a10b5757d44
+          url: https://files.pythonhosted.org/packages/f1/88/0289b4ed1378880439ee9791b37aed0f306d8ea0a85be074f3df6465f568/livekit_local_inference-0.3.2-cp314-cp314-macosx_10_15_x86_64.whl
+          sha256: b5f02a156f3265159bfc5d91bc76d625f8e5978d4300aaf8cac3931cd02b0670
   - if: target_platform == "osx-arm64"
     then:
       - if: match(python, "3.11.*")
         then:
-          url: https://files.pythonhosted.org/packages/30/04/0a597bc2836af621107caf1b087248c7da5eefa15ab95bccfc0640bc986d/livekit_local_inference-0.3.1-cp311-cp311-macosx_11_0_arm64.whl
-          sha256: c2ed6354349bb813ad85fdb03ed0ee7b8b13815da88ebf1b2d6af2549dbde78a
+          url: https://files.pythonhosted.org/packages/37/20/fc0e1c73c07fd69bd29144e826a301215883c113f78576d8dc9eb18970b7/livekit_local_inference-0.3.2-cp311-cp311-macosx_11_0_arm64.whl
+          sha256: 93e928cc9c60d14bb18a9565fa5f0432093cd538fdaba9ab6b1dea6593d824e0
       - if: match(python, "3.12.*")
         then:
-          url: https://files.pythonhosted.org/packages/65/5b/d44362046ade9cdc3a828736162dc3e202ef0b9b86b2ea813f8236918a56/livekit_local_inference-0.3.1-cp312-cp312-macosx_11_0_arm64.whl
-          sha256: 0ea258d79e159b9000dbb3ecacc4109840bb04511fa6fc742ebc353bd921050f
+          url: https://files.pythonhosted.org/packages/a5/3f/7909b4b097788f19031379c554a93964295b954af14e0fd1d4e995d942cb/livekit_local_inference-0.3.2-cp312-cp312-macosx_11_0_arm64.whl
+          sha256: 9f69b3bf4f8f110ba17ed27b6d6332e67a5d7c93a9255fd7838f639585b3014d
       - if: match(python, "3.13.*")
         then:
-          url: https://files.pythonhosted.org/packages/52/3d/cd4b4151a2cb565cebc9de723b1334ff3b1e60ad60e852ad1e71792ef74f/livekit_local_inference-0.3.1-cp313-cp313-macosx_11_0_arm64.whl
-          sha256: 13a0ff79a5c052bdaf62f004bc9377597b95f55cfa6f5d804a7280ba1b03e563
+          url: https://files.pythonhosted.org/packages/51/3f/f326f5aa3d0fac662733c84c4fafd4315f45b005be940d793fc227f0edb4/livekit_local_inference-0.3.2-cp313-cp313-macosx_11_0_arm64.whl
+          sha256: c3a0443a78c0cc9f7d5a941b6ab2f46244d9cb09074c17a5b00caaa42ccf5765
       - if: match(python, "3.14.*")
         then:
-          url: https://files.pythonhosted.org/packages/ab/72/0bd3aad7fd1f151256f30c9bad7167a8b83abf9f4af9ab5c915142c4f284/livekit_local_inference-0.3.1-cp314-cp314-macosx_11_0_arm64.whl
-          sha256: c86cf293d33dd3d3b29ac6be89e00aeb61df8179176bd9c055e83dec99aa10d8
+          url: https://files.pythonhosted.org/packages/d0/a9/07e9786b70b867840f037a93018755ed35c914a1e55940efb1bfa51011bc/livekit_local_inference-0.3.2-cp314-cp314-macosx_11_0_arm64.whl
+          sha256: a5f2fdaab10a6716eb63d9b2a887b403b7a9bb4246c30bc07cf876ed3ad4130b
   - if: target_platform == "win-64"
     then:
       - if: match(python, "3.11.*")
         then:
-          url: https://files.pythonhosted.org/packages/35/0f/7ac517c59cf1bd514857c98ddd8059667b964ce277359db66ebd98003d34/livekit_local_inference-0.3.1-cp311-cp311-win_amd64.whl
-          sha256: eddd13edbe1ab6e91c42b866befe58017aaa547f7a9ce518f14df49693ad0921
+          url: https://files.pythonhosted.org/packages/ad/42/363b4a0d53cf89f44bc9d328fe7fca6b31c5cbdb0dd21639f6ac09812233/livekit_local_inference-0.3.2-cp311-cp311-win_amd64.whl
+          sha256: a53630f8590924ecec6ec87b0e2ab2d72d9394891d243381dbee548caefd4d41
       - if: match(python, "3.12.*")
         then:
-          url: https://files.pythonhosted.org/packages/c8/82/1803fa919822e5d3ad95d0e6333d5002f960092f933f3e6d9722efe7b475/livekit_local_inference-0.3.1-cp312-cp312-win_amd64.whl
-          sha256: 2746c45cdd784331c82d6bb33d77f94f9ea946816df00067b18c5a9e6fb27ce0
+          url: https://files.pythonhosted.org/packages/72/5e/fd51c860c4323a45e4ff4a862378cff074b26efe26466ce77b4003deb73d/livekit_local_inference-0.3.2-cp312-cp312-win_amd64.whl
+          sha256: d2a170fc408c450061d1f1097b28a87cb4577f25847a72a12fd06bf27bfc84bb
       - if: match(python, "3.13.*")
         then:
-          url: https://files.pythonhosted.org/packages/4d/ee/4cdb909da0ad5c8f7f80b7fa7fc12ee3258af3427cda05e6761d4d190cd3/livekit_local_inference-0.3.1-cp313-cp313-win_amd64.whl
-          sha256: 9ca425e91ba336a14a74df6c0f02f636dd4684e097cc9eef55e448c74764079c
+          url: https://files.pythonhosted.org/packages/19/c9/c1833a46656399a58aae28d974371b3fb549e54feec093be583a4d669555/livekit_local_inference-0.3.2-cp313-cp313-win_amd64.whl
+          sha256: 6aa2dff9a2e738fdedb963d77987f4e41ceb6cd32dedfc385bd29638f5d6aeac
       - if: match(python, "3.14.*")
         then:
-          url: https://files.pythonhosted.org/packages/2f/e6/1ebd910f9309b56c41afd50c43ad684b9f866ca5526dcfd9a8b5e99f64f9/livekit_local_inference-0.3.1-cp314-cp314-win_amd64.whl
-          sha256: 6da46b3a6e891194476e5443e113d85607d1742f61b4d21fac16b4ee994add93
+          url: https://files.pythonhosted.org/packages/c4/ee/ddf1cf0e87a8a0421ba79bf3a3c82ce40dc4a3b6993aaa4c38a5254bc784/livekit_local_inference-0.3.2-cp314-cp314-win_amd64.whl
+          sha256: d0552f2b499d435cf3bd428b14a0ee6462c255625ed5e9ceb2c9d4dff053d7fc
 
 build:
   number: 0
