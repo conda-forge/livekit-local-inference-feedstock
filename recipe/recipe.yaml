@@ -107,7 +107,7 @@ source:
           sha256: d0552f2b499d435cf3bd428b14a0ee6462c255625ed5e9ceb2c9d4dff053d7fc
 
 build:
-  number: 0
+  number: 1
   script: python ${{ RECIPE_DIR }}/build.py
 
 requirements:
